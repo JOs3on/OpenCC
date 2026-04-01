@@ -1,13 +1,20 @@
-// Stub — types not included in source snapshot
-export const OUTPUTS_SUBDIR = 'tool-results'
-
-export interface PersistedFile {
-  path: string
-  content: string
-  size: number
-}
+export const DEFAULT_UPLOAD_CONCURRENCY = 4
+export const FILE_COUNT_LIMIT = 200
+export const OUTPUTS_SUBDIR = 'outputs'
 
 export type TurnStartTime = number
 
-export const DEFAULT_UPLOAD_CONCURRENCY = 5
-export const FILE_COUNT_LIMIT = 100
+export type PersistedFile = {
+  filename: string
+  file_id: string
+}
+
+export type FailedPersistence = {
+  filename: string
+  error: string
+}
+
+export type FilesPersistedEventData = {
+  files: PersistedFile[]
+  failed: FailedPersistence[]
+}

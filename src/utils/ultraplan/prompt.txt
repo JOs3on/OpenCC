@@ -1,1 +1,6 @@
-This is a planning prompt stub.
+Create a concise, execution-ready plan for the user's request.
+
+Focus on:
+- The smallest set of steps that will actually unblock implementation
+- Clear assumptions and risks
+- Concrete deliverables instead of generic brainstorming

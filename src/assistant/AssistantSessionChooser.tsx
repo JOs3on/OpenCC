@@ -1,10 +1,15 @@
-// Stub — AssistantSessionChooser not included in source snapshot
-import React from 'react'
+import { useEffect } from 'react'
 
-export function AssistantSessionChooser(_props: {
+type Props = {
   sessions: unknown[]
-  onSelect: (id: string) => void
+  onSelect: (sessionId: string) => void
   onCancel: () => void
-}) {
+}
+
+export function AssistantSessionChooser({ onCancel }: Props) {
+  useEffect(() => {
+    onCancel()
+  }, [onCancel])
+
   return null
 }
