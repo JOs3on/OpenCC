@@ -42,9 +42,9 @@ To start the interactive chat interface with OpenRouter, set your environment va
 ### Set Credentials
 ```bash
 export CLAUDE_CODE_USE_OPENAI=1
-export OPENAI_API_KEY="sk-or-v1-your-key-here"
+export OPENAI_API_KEY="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"
 export OPENAI_BASE_URL="https://openrouter.ai/api/v1"
-export OPENAI_MODEL="qwen/qwen3.6-plus-preview:free"
+export OPENAI_MODEL="qwen/qwen3.6-plus:free"
 ```
 
 ### Start Chat
